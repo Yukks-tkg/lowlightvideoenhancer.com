@@ -40,4 +40,24 @@
   </url> <url>
    <loc>https://lowlightvideoenhancer.com/guide/</loc>
   </url>
+  <url>
+    <loc>https://lowlightvideoenhancer.com/de/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lowlightvideoenhancer.com/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://lowlightvideoenhancer.com/ja/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://lowlightvideoenhancer.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://lowlightvideoenhancer.com/pt/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://lowlightvideoenhancer.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://lowlightvideoenhancer.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lowlightvideoenhancer.com/"/>
+  </url>
+  <url>
+    <loc>https://lowlightvideoenhancer.com/fr/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lowlightvideoenhancer.com/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://lowlightvideoenhancer.com/ja/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://lowlightvideoenhancer.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://lowlightvideoenhancer.com/pt/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://lowlightvideoenhancer.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://lowlightvideoenhancer.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lowlightvideoenhancer.com/"/>
+  </url>
 </urlset>
