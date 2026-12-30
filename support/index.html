@@ -27,7 +27,7 @@ header{border-bottom:1px solid var(--line);background:rgba(251,251,253,.92)}
 .nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 24px;flex-wrap:wrap}
 .brand{display:inline-flex;align-items:center;gap:10px;font-weight:600;color:var(--navy);text-decoration:none;font-size:1rem;letter-spacing:-.01em}
 .brand img{width:30px;height:30px;border-radius:8px}
-.langs{display:flex;gap:14px;font-size:.9rem}
+.langs{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:.9rem}
 .langs a{color:var(--muted);text-decoration:none}
 .langs a:hover{color:var(--navy)}
 .langs a[aria-current]{color:var(--violet);font-weight:600}
@@ -78,7 +78,7 @@ details p{color:var(--sub);margin:10px 0 0}
 footer{border-top:1px solid var(--line);padding:32px 0 48px;color:var(--muted);font-size:.9rem}
 footer p{margin:0 0 8px}
 footer a{color:var(--muted)}
-footer .langs{display:flex;gap:14px;margin:0 0 8px}
+footer .langs{margin:0 0 8px}
 @media(max-width:640px){
 body{font-size:16px}
 .hero{padding:44px 0 4px}
@@ -105,7 +105,7 @@ th,td{padding:10px 6px;font-size:.92rem}
 <body>
 <header><div class="wrap nav">
 <a class="brand" href="/"><img src="/images/icon.png" alt="" width="512" height="512">Low Light Video Enhancer</a>
-<nav class="langs" aria-label="Language"><a href="/" hreflang="en">English</a><a href="/ja/" hreflang="ja">日本語</a><a href="/es/" hreflang="es">Español</a></nav>
+<nav class="langs" aria-label="Homepage by language"><a href="/" hreflang="en">English</a><a href="/ja/" hreflang="ja">日本語</a><a href="/es/" hreflang="es">Español</a><a href="/pt/" hreflang="pt">Português</a><a href="/de/" hreflang="de">Deutsch</a><a href="/fr/" hreflang="fr">Français</a></nav>
 </div></header>
 <main>
 <div class="wrap doc">
@@ -131,7 +131,7 @@ th,td{padding:10px 6px;font-size:.92rem}
 <footer><div class="wrap">
 <p>Low Light Video Enhancer — Designed for iPhone. Requires iOS 18.6 or later.</p>
 <p><a href="https://apps.apple.com/app/low-light-video-enhancer/id6756739468">App Store</a> · <a href="/privacy/">Privacy Policy</a> · <a href="/support/">Support</a></p>
-<nav class="langs" aria-label="Language"><a href="/" hreflang="en">English</a><a href="/ja/" hreflang="ja">日本語</a><a href="/es/" hreflang="es">Español</a></nav>
+<nav class="langs" aria-label="Homepage by language"><a href="/" hreflang="en">English</a><a href="/ja/" hreflang="ja">日本語</a><a href="/es/" hreflang="es">Español</a><a href="/pt/" hreflang="pt">Português</a><a href="/de/" hreflang="de">Deutsch</a><a href="/fr/" hreflang="fr">Français</a></nav>
 <p>Contact: <a href="mailto:y.takagi.phi@gmail.com">y.takagi.phi@gmail.com</a></p>
 <p>© 2026 Yuki Takagi</p>
 </div></footer>
